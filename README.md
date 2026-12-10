@@ -4,9 +4,11 @@ Repositorio con proyectos de simulación en NI Multisim.
 
 ## Estructura
 
-- `analogico/` — Circuitos analógicos (amplificadores, filtros, osciladores...)
-- `digital/` — Circuitos digitales (flip-flops, contadores, multiplexores...)
-- `practicas/` — Prácticas de clase
+- `FC/` —> Fundamentos de Computadores, Circuitos analógicos (amplificadores, filtros, osciladores...)
+    - `analogico/` —> Circuitos analógicos (amplificadores, filtros, osciladores...)
+    - `digital/` —> Circuitos digitales (flip-flops, contadores, multiplexores...)
+    - `practicas/` —> Prácticas de clase
+- `EC/` —> Estructura de Computadores (TODO...)
 
 ## Uso
 
